@@ -367,10 +367,12 @@ Admin can upload up to 5 different images for each vehicle, with individual imag
 - Check CSS file paths
 - Verify JavaScript is enabled
 
-## Author
+## 👥 Development Team
 
-**Azizul Abedin Azmi**
-- GitHub: [azizulabedinazmi](https://github.com/azizulabedinazmi)
+| Name | Role | Worked on | Profiles |
+| --- | --- | --- | --- |
+| **[Azizul Abedin Azmi](https://github.com/azizulabedinazmi)** | Lead Developer | Led development; testing, UI and report | [![GitHub](https://img.shields.io/badge/GitHub-Azizul%20Abedin%20Azmi-181717?logo=github&logoColor=white)](https://github.com/azizulabedinazmi) [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5269--6900-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5269-6900) |
+| **[Tanzila Afrin](https://github.com/Tanzila-Afrin)** | Developer | testing, UI and report | [![GitHub](https://img.shields.io/badge/GitHub-Tanzila%20Afrin-181717?logo=github&logoColor=white)](https://github.com/Tanzila-Afrin) [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9724--662X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9724-662X) |
 
 ## License
 
